@@ -1,0 +1,9 @@
+{
+  "firestore": [
+    {
+      "database": "erudoapp",
+      "rules": "firestore.rules",
+      "indexes": "firestore.indexes.json"
+    }
+  ]
+}
